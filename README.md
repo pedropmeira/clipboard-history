@@ -147,3 +147,4 @@ clipboard-history/
 ## 📄 Licença
 
 MIT © [Pedro Meira](https://github.com/pedropmeira)
+
